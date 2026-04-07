@@ -6,4 +6,4 @@ elif a==0:
 else:
     print("Number is odd")
 print("hii")
-
+print("0")
